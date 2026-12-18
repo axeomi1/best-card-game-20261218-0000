@@ -1,0 +1,6 @@
+[
+  { "name": "1-duel-intent-chain.jpg", "query": "?shot=duel&seed=7" },
+  { "name": "2-combo-surge.jpg", "query": "?shot=combo&seed=7" },
+  { "name": "3-campaign-ladder.jpg", "query": "?shot=ladder&seed=7" },
+  { "name": "4-settlement-build.jpg", "query": "?shot=result&seed=7" }
+]

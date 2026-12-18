@@ -1,0 +1,31 @@
+.ladder-stats{text-align:center;font-size:19px;color:#aef0e4}
+.ladder-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.rung{font:inherit;text-align:left;color:#f4ecd8;background:rgba(6,24,40,.88);border:2px solid #31597a;
+ border-radius:18px;padding:14px;display:flex;flex-direction:column;gap:3px}
+.rung .portrait{width:76px;height:76px}.rung h3{margin:4px 0 0;font-size:21px;color:#fdf3d0}
+.rung p{margin:2px 0;font-size:14.5px}.rung-quote{font-style:italic;color:#ffd9a0}
+.rung.next{border-color:#ffd166;box-shadow:0 0 22px rgba(255,209,102,.35)}
+.rung.beaten{opacity:.62}.rung.locked{opacity:.75}
+.rung-badge{font-weight:bold;color:#ffd166;letter-spacing:.08em}
+.intro-vignette{text-align:center;font-style:italic;font-size:19px;color:#cfe8ef;margin:4px 60px}
+.result{align-items:center;text-align:center}
+.result-win .screen-title{color:#aef0e4}.result-lose .screen-title{color:#ffb3ab}
+.result-story{font-size:21px;font-style:italic;max-width:820px;color:#e8f2f2}
+.result-stats{display:flex;gap:16px}.result-stats div{background:rgba(6,24,40,.88);
+ border:2px solid #2ec4b6;border-radius:16px;padding:16px 26px;display:flex;flex-direction:column}
+.result-stats b{font-size:38px;color:#ffd166}.result-stats span{color:#bfe3ea}
+.result-log{color:#dceef2;font-size:16px}
+.picker{align-items:center;text-align:center}
+.picker-grid{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+.pick-card{font:inherit;width:270px;cursor:pointer;color:#f4ecd8;background:linear-gradient(165deg,#123a56,#081f33);
+ border:3px solid #ffd166;border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:9px;font-size:16px}
+.pick-card:hover{transform:translateY(-4px)}.pick-card strong{font-size:22px;color:#ffd166}
+.pick-icon{font-size:52px}
+.seed-label{font-size:20px}.seed-label input{font:inherit;font-size:20px;padding:8px 12px;border-radius:10px;
+ border:2px solid #2ec4b6;background:#06283c;color:#fdf3d0}
+.help-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;background:rgba(6,24,40,.85);
+ border-radius:18px;padding:18px 26px}.help-grid h3{color:#ffd166;margin:10px 0 4px}
+.help-grid p{margin:4px 0;font-size:15.5px}
+.deck-preview{text-align:center}.deck-preview h3{color:#aef0e4}
+.result{min-height:0;gap:8px}.result .screen-title{font-size:38px}
+.deck-preview .card{width:118px;padding:6px}.deck-preview .card-text{font-size:12px}

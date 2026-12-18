@@ -1,0 +1,14 @@
+.game-title{text-align:center;font-size:104px;letter-spacing:.06em;margin:0;color:#fdf3d0;
+ text-shadow:0 4px 0 #0d6e6e,0 8px 0 #0b3b4a,0 16px 34px rgba(0,0,0,.75)}
+.mode-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:6px}
+.mode-card{font:inherit;text-align:left;cursor:pointer;border-radius:16px;padding:16px;color:#f4ecd8;
+ background:linear-gradient(160deg,rgba(13,60,86,.94),rgba(8,34,54,.94));border:2px solid #2ec4b6;
+ display:flex;flex-direction:column;gap:7px;font-size:15px}
+.mode-card:hover{border-color:#ffd166;transform:translateY(-3px)}
+.mode-card strong{font-size:21px;color:#ffd166}.mode-icon{font-size:34px}
+.archetype-row h3{text-align:center;margin:8px 0 6px;color:#aef0e4}
+.archetype-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.arch-card{font:inherit;text-align:left;cursor:pointer;border-radius:14px;padding:12px;color:#e8f2f2;
+ background:rgba(8,34,54,.9);border:2px solid #31597a;display:flex;flex-direction:column;gap:5px;font-size:14px}
+.arch-card strong{color:#7be0ff;font-size:18px}.arch-card.selected{border-color:#ffd166;background:rgba(60,44,10,.92)}
+.title-foot{text-align:center;color:#bfe3ea;font-size:15px}

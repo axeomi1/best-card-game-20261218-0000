@@ -1,0 +1,39 @@
+.duel{gap:9px}
+.duel-head{display:flex;gap:10px;align-items:center}
+.mode-chip{background:#ffd166;color:#12202e;border-radius:999px;padding:4px 14px;font-weight:bold}
+.duel-title{flex:1;text-align:center;font-size:21px;letter-spacing:.14em;color:#fdf3d0}
+.rival-panel{display:flex;gap:18px;align-items:center;background:rgba(6,24,40,.82);
+ border:2px solid #31597a;border-radius:18px;padding:12px 18px}
+.portrait{width:104px;height:104px;flex:none}
+.rival-info{flex:1}.rival-info h2{margin:0;font-size:31px;color:#fdf3d0}
+.rival-title{margin:2px 0;color:#7be0ff}
+.rival-quote{font-style:italic;color:#ffd9a0;margin:6px 0 0;font-size:17px}
+.hp-bar{position:relative;background:#2a1218;border:1px solid #000;border-radius:9px;height:27px;overflow:hidden;max-width:520px}
+.hp-fill{height:100%;transition:width .35s}
+.rival-hp{background:linear-gradient(90deg,#c0392b,#ff6b6b)}
+.player-hp{background:linear-gradient(90deg,#0d6e6e,#2ec4b6)}
+.hp-bar span{position:absolute;inset:0;text-align:center;line-height:27px;font-weight:bold;
+ color:#fff;text-shadow:0 1px 3px #000;letter-spacing:.06em}
+.intent{flex:none;width:330px;background:linear-gradient(160deg,#5a1414,#3a0d18);
+ border:3px solid #ff6b6b;border-radius:16px;padding:12px 16px;display:flex;flex-direction:column;gap:4px}
+.intent-label{font-size:12.5px;letter-spacing:.12em;color:#ffb3ab}
+.intent strong{font-size:22px;color:#fff}
+.intent-hint{color:#ffd9a0;font-size:14px}
+.intent-danger{animation:pulse 1s infinite alternate}
+@keyframes pulse{from{box-shadow:0 0 0 rgba(255,107,107,0)}to{box-shadow:0 0 26px rgba(255,107,107,.85)}}
+.table-mid{display:flex;gap:16px;align-items:stretch}
+.table-mid .rival-hand{flex:1;background:rgba(6,24,40,.55);border-radius:16px;padding:10px}
+.duel-log{width:360px;background:rgba(4,16,28,.88);border:1px solid #31597a;border-radius:16px;padding:8px 14px}
+.duel-log h4{margin:4px 0;color:#ffd166}.duel-log p{margin:3px 0;font-size:14.5px;color:#dceef2}
+.player-hud{display:flex;gap:18px;align-items:center;background:rgba(6,24,40,.85);
+ border:2px solid #2ec4b6;border-radius:18px;padding:12px 18px}
+.hud-main{flex:1}.hud-main h3{margin:0 0 6px;color:#aef0e4}
+.hud-stats{margin:7px 0 3px;font-size:17px}.stakes{color:#ffd166;font-size:20px}
+.charm-tray{margin:4px 0}.charm-chip{background:#123a56;border:1px solid #ffd166;border-radius:999px;
+ padding:3px 11px;margin-right:6px;font-size:14px;display:inline-block}
+.hud-actions{display:flex;flex-direction:column;gap:9px}
+.btn-gambit{background:linear-gradient(160deg,#7a4a00,#5a3400);border-color:#ffd166;font-size:18px}
+.btn-end{background:#0d6e6e;font-size:20px}
+.tide-meter{width:52px;height:96px;border:2px solid #2ec4b6;border-radius:10px;position:relative;overflow:hidden;background:#06283c}
+.tide-fill{position:absolute;bottom:0;left:0;right:0;background:linear-gradient(0deg,#0d6e6e,#2ec4b6)}
+.tide-meter span{position:absolute;inset:auto 0 4px;text-align:center;font-size:11px;font-weight:bold;color:#fff;text-shadow:0 1px 2px #000}

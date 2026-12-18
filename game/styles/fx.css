@@ -1,0 +1,12 @@
+#banner{position:fixed;left:0;right:0;top:34%;z-index:50;text-align:center;pointer-events:none;opacity:0}
+#banner.banner-on{animation:bannerSlam 1.6s ease-out forwards}
+.banner-main{font-size:74px;font-weight:bold;letter-spacing:.05em;color:#ffd166;
+ text-shadow:0 4px 0 #7a4a00,0 10px 30px rgba(0,0,0,.8)}
+.banner-sub{font-size:24px;color:#fff;text-shadow:0 2px 8px #000}
+@keyframes bannerSlam{0%{opacity:0;transform:scale(2.2)}18%{opacity:1;transform:scale(1)}
+ 75%{opacity:1}100%{opacity:0;transform:scale(.96) translateY(-16px)}}
+.floater{position:fixed;z-index:60;font-size:34px;font-weight:bold;pointer-events:none;
+ text-shadow:0 2px 6px #000;animation:floatUp 1.25s ease-out forwards}
+@keyframes floatUp{to{transform:translateY(-84px);opacity:0}}
+.term{border-bottom:1px dotted #ffd166;cursor:help}
+.empty-hand{color:#cfe8ef;font-style:italic}
