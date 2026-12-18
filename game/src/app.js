@@ -20,7 +20,8 @@ import { shake } from './fx/feel-shake.js';
 import { showBanner } from './fx/feel-banner.js';
 // Controller: wires screens, modes, duel actions, keyboard, and deterministic shot states.
 const rng=makeRng((Date.now()%100000)+7);
-function archetype(){ return ARCHETYPE_BY_ID[G.archetypeId]; }
+// Fall back to the first archetype if a stale save names one that no longer exists.
+function archetype(){ return ARCHETYPE_BY_ID[G.archetypeId] ?? Object.values(ARCHETYPE_BY_ID)[0]; }
 function startDuel(rival,{hp=32,maxHp=32,charms=null,score=0,stakes=1,seed=null,label=''}={}){
   G.duel=newDuel({rival,archetype:archetype(),charms:charms??[archetype().startingCharm],
     rng:seed!=null?makeRng(seed):rng,hp,maxHp,score,stakes});
@@ -166,6 +167,7 @@ export function boot(){
   document.addEventListener('click',e=>{ const el=e.target.closest('[data-action]');
     if(el&&actions[el.dataset.action]) actions[el.dataset.action](el); });
   document.addEventListener('keydown',e=>{
+    if(e.repeat||e.metaKey||e.ctrlKey||e.altKey) return; // leave browser shortcuts alone
     if(G.screen==='duel'&&G.duel){
       if(/^[1-7]$/.test(e.key)){ const r=playCard(G.duel,Number(e.key)-1); if(r) afterAction(r); }
       else if(e.key==='Enter') actions.end();

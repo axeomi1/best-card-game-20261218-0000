@@ -1,45 +1,46 @@
-// Harbour charms, set B: passive relics won on the campaign ladder.
+// Harbour charms, second tray — the rest of the draft pool. Same contract:
+// an id the campaign can hold, a hook the sim checks, text that tells truth.
 export const CHARMS_B = [
- {
-  "id": "moon-chart",
-  "name": "Moon Chart",
-  "text": "Suit-chain combos give +1 extra power per link.",
-  "hook": "chain1",
-  "icon": "🌙"
- },
- {
-  "id": "wreck-coin",
-  "name": "Wreck Coin",
-  "text": "Gambit stakes multiply score one extra step.",
-  "hook": "gambit1",
-  "icon": "🪙"
- },
- {
-  "id": "deep-pearl",
-  "name": "Deep Pearl",
-  "text": "Hexes reduce rival intent by +1 more.",
-  "hook": "hex1",
-  "icon": "🦪"
- },
- {
-  "id": "storm-kettle",
-  "name": "Storm Kettle",
-  "text": "After taking 8+ damage in a turn, draw 2.",
-  "hook": "revenge",
-  "icon": "🫖"
- },
- {
-  "id": "harbour-key",
-  "name": "Harbour Key",
-  "text": "Opening hand is 6 cards instead of 5.",
-  "hook": "hand6",
-  "icon": "🗝"
- },
- {
-  "id": "second-skin",
-  "name": "Second Skin",
-  "text": "Gain 2 guard at the start of every turn.",
-  "hook": "turnGuard2",
-  "icon": "🐚"
- }
+  {
+    id: 'storm-kettle',
+    name: 'Storm Kettle',
+    icon: '🫖',
+    hook: 'revenge',
+    text: 'Take 8+ damage in a turn and it boils: draw 2.'
+  },
+  {
+    id: 'harbour-bell',
+    name: 'Harbour Bell',
+    icon: '🔔',
+    hook: 'turnGuard2',
+    text: 'Gain 2 guard at the start of each of your turns.'
+  },
+  {
+    id: 'sailor-knot',
+    name: "Sailor's Knot",
+    icon: '🪢',
+    hook: 'energy1',
+    text: 'Start every duel with 1 extra energy.'
+  },
+  {
+    id: 'glass-float',
+    name: 'Glass Float',
+    icon: '🔮',
+    hook: 'guard3',
+    text: 'Your first guard card each turn gains +3.'
+  },
+  {
+    id: 'squid-ink',
+    name: 'Squid Ink Vial',
+    icon: '🦑',
+    hook: 'hex1',
+    text: 'Your hexes weaken the shown intent by 1 more.'
+  },
+  {
+    id: 'kelp-poultice',
+    name: 'Kelp Poultice',
+    icon: '🌿',
+    hook: 'mend2',
+    text: 'Every mend repairs 2 extra hull.'
+  }
 ];

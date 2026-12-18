@@ -1,135 +1,136 @@
-// The twelve Brine cards: draw, tempo, cheap chains. Ranks 1-12 feed rising-sequence combos.
+// Brine current — draw, tempo and cheap chains. The tide always collects:
+// brine cards cost little, refill the hand, and reward playing three in a row.
 export const BRINE_CARDS = [
- {
-  "id": "brine-1",
-  "name": "Foam Skimmer",
-  "suit": "brine",
-  "rank": 1,
-  "cost": 0,
-  "kind": "strike",
-  "power": 3,
-  "text": "Strike for 3.",
-  "flavor": "It leaves before you finish reading it."
- },
- {
-  "id": "brine-2",
-  "name": "Ebb Runner",
-  "suit": "brine",
-  "rank": 2,
-  "cost": 0,
-  "kind": "guard",
-  "power": 5,
-  "text": "Gain 5 guard.",
-  "flavor": "Salt on the lip, speed in the wrist."
- },
- {
-  "id": "brine-3",
-  "name": "Salt Kiss",
-  "suit": "brine",
-  "rank": 3,
-  "cost": 1,
-  "kind": "draw",
-  "power": 1,
-  "text": "Draw 1 card.",
-  "flavor": "A kiss that pulls you under."
- },
- {
-  "id": "brine-4",
-  "name": "Undertow",
-  "suit": "brine",
-  "rank": 4,
-  "cost": 1,
-  "kind": "strike",
-  "power": 6,
-  "text": "Strike for 6.",
-  "flavor": "The floor of the sea tilts."
- },
- {
-  "id": "brine-5",
-  "name": "Harbour Bell Toll",
-  "suit": "brine",
-  "rank": 5,
-  "cost": 1,
-  "kind": "mend",
-  "power": 4,
-  "text": "Mend 4 hull.",
-  "flavor": "Every harbour hears it twice."
- },
- {
-  "id": "brine-6",
-  "name": "Riptide Jab",
-  "suit": "brine",
-  "rank": 6,
-  "cost": 1,
-  "kind": "hex",
-  "power": 3,
-  "text": "Hex: rival loses 3 power next intent.",
-  "flavor": "Fast water needs no permission."
- },
- {
-  "id": "brine-7",
-  "name": "Brine Weaver",
-  "suit": "brine",
-  "rank": 7,
-  "cost": 2,
-  "kind": "strike",
-  "power": 9,
-  "text": "Strike for 9.",
-  "flavor": "She braids currents like hair."
- },
- {
-  "id": "brine-8",
-  "name": "Tide Table",
-  "suit": "brine",
-  "rank": 8,
-  "cost": 2,
-  "kind": "guard",
-  "power": 11,
-  "text": "Gain 11 guard.",
-  "flavor": "Know the hour, own the shore."
- },
- {
-  "id": "brine-9",
-  "name": "Second Wave",
-  "suit": "brine",
-  "rank": 9,
-  "cost": 2,
-  "kind": "draw",
-  "power": 2,
-  "text": "Draw 2 cards.",
-  "flavor": "The first wave was only asking."
- },
- {
-  "id": "brine-10",
-  "name": "Moonpull",
-  "suit": "brine",
-  "rank": 10,
-  "cost": 3,
-  "kind": "strike",
-  "power": 12,
-  "text": "Strike for 12.",
-  "flavor": "The moon leans closer."
- },
- {
-  "id": "brine-11",
-  "name": "Breakwater",
-  "suit": "brine",
-  "rank": 11,
-  "cost": 3,
-  "kind": "hex",
-  "power": 4,
-  "text": "Hex: rival loses 4 power next intent.",
-  "flavor": "Stone that learned patience."
- },
- {
-  "id": "brine-12",
-  "name": "The Returning Sea",
-  "suit": "brine",
-  "rank": 12,
-  "cost": 3,
-  "kind": "strike",
-  "power": 14,
-  "text": "Strike for 14.",
-  "flavor": "It always comes back for its due."
- }
+  {
+    id: 'brine-skimmer',
+    name: 'Skimmer Wake',
+    suit: 'brine',
+    kind: 'strike',
+    cost: 0,
+    power: 3,
+    rank: 1,
+    text: 'Strike 3. Free — start a chain with it.',
+    flavor: 'First ripple, then the whole harbour leans in.'
+  },
+  {
+    id: 'brine-bucket-line',
+    name: 'Bucket Line',
+    suit: 'brine',
+    kind: 'draw',
+    cost: 1,
+    power: 2,
+    rank: 2,
+    text: 'Draw 2 cards.',
+    flavor: 'Pass it on, pass it on — nobody asks whose bucket.'
+  },
+  {
+    id: 'brine-salt-slap',
+    name: 'Salt Slap',
+    suit: 'brine',
+    kind: 'strike',
+    cost: 1,
+    power: 5,
+    rank: 3,
+    text: 'Strike 5.',
+    flavor: 'It stings worse than the insult that came with it.'
+  },
+  {
+    id: 'brine-foam-step',
+    name: 'Foam Step',
+    suit: 'brine',
+    kind: 'guard',
+    cost: 1,
+    power: 5,
+    rank: 4,
+    text: 'Gain 5 guard.',
+    flavor: 'Stand where the wave already finished arguing.'
+  },
+  {
+    id: 'brine-tide-ledger',
+    name: 'Tide Ledger',
+    suit: 'brine',
+    kind: 'draw',
+    cost: 2,
+    power: 3,
+    rank: 5,
+    text: 'Draw 3 cards.',
+    flavor: 'Every debt the sea owes you, written in wet ink.'
+  },
+  {
+    id: 'brine-crosscurrent',
+    name: 'Crosscurrent Jab',
+    suit: 'brine',
+    kind: 'strike',
+    cost: 2,
+    power: 7,
+    rank: 6,
+    text: 'Strike 7.',
+    flavor: 'It arrives from the side you were not watching.'
+  },
+  {
+    id: 'brine-harbour-rinse',
+    name: 'Harbour Rinse',
+    suit: 'brine',
+    kind: 'mend',
+    cost: 1,
+    power: 4,
+    rank: 7,
+    text: 'Mend 4 hull.',
+    flavor: 'Cold water, clean wound, no questions asked.'
+  },
+  {
+    id: 'brine-drag-net',
+    name: 'Drag Net',
+    suit: 'brine',
+    kind: 'hex',
+    cost: 1,
+    power: 3,
+    rank: 8,
+    text: 'Weaken the shown intent by 3.',
+    flavor: 'Whatever they were winding up is now full of kelp.'
+  },
+  {
+    id: 'brine-spring-flood',
+    name: 'Spring Flood',
+    suit: 'brine',
+    kind: 'strike',
+    cost: 3,
+    power: 11,
+    rank: 9,
+    text: 'Strike 11.',
+    flavor: 'Twice a year the pier belongs to the water. Today counts.'
+  },
+  {
+    id: 'brine-eddy-wall',
+    name: 'Eddy Wall',
+    suit: 'brine',
+    kind: 'guard',
+    cost: 2,
+    power: 8,
+    rank: 10,
+    text: 'Gain 8 guard.',
+    flavor: 'A whirlpool is just a wall that learned to spin.'
+  },
+  {
+    id: 'brine-bailer-song',
+    name: 'Bailer Song',
+    suit: 'brine',
+    kind: 'mend',
+    cost: 2,
+    power: 7,
+    rank: 11,
+    text: 'Mend 7 hull.',
+    flavor: 'Sing on the throw, breathe on the scoop. Hulls mend to rhythm.'
+  },
+  {
+    id: 'brine-collectors-tide',
+    name: "Collector's Tide",
+    suit: 'brine',
+    kind: 'strike',
+    cost: 2,
+    power: 8,
+    rank: 12,
+    text: 'Strike 8. The tide always collects.',
+    flavor: 'You borrowed calm all duel. The bill just came due.'
+  }
 ];

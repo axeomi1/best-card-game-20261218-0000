@@ -1,135 +1,136 @@
-// The twelve Deep cards: hexes, mend, late-game dread. Ranks 1-12 feed rising-sequence combos.
+// Deep current — hexes, mend and late-game dread. What sinks, remembers:
+// deep cards blunt the rival's shown intent and outlast everything else.
 export const DEEP_CARDS = [
- {
-  "id": "deep-1",
-  "name": "Cold Current",
-  "suit": "deep",
-  "rank": 1,
-  "cost": 0,
-  "kind": "strike",
-  "power": 3,
-  "text": "Strike for 3.",
-  "flavor": "Cold that thinks."
- },
- {
-  "id": "deep-2",
-  "name": "Drowned Bell",
-  "suit": "deep",
-  "rank": 2,
-  "cost": 0,
-  "kind": "guard",
-  "power": 5,
-  "text": "Gain 5 guard.",
-  "flavor": "It rings where no hand can reach."
- },
- {
-  "id": "deep-3",
-  "name": "Pressure",
-  "suit": "deep",
-  "rank": 3,
-  "cost": 1,
-  "kind": "draw",
-  "power": 1,
-  "text": "Draw 1 card.",
-  "flavor": "The sea sits on your chest."
- },
- {
-  "id": "deep-4",
-  "name": "Angler Lure",
-  "suit": "deep",
-  "rank": 4,
-  "cost": 1,
-  "kind": "strike",
-  "power": 6,
-  "text": "Strike for 6.",
-  "flavor": "A light that means teeth."
- },
- {
-  "id": "deep-5",
-  "name": "Abyssal Tithe",
-  "suit": "deep",
-  "rank": 5,
-  "cost": 1,
-  "kind": "mend",
-  "power": 4,
-  "text": "Mend 4 hull.",
-  "flavor": "Pay what the dark is owed."
- },
- {
-  "id": "deep-6",
-  "name": "Sunken Choir",
-  "suit": "deep",
-  "rank": 6,
-  "cost": 1,
-  "kind": "hex",
-  "power": 3,
-  "text": "Hex: rival loses 3 power next intent.",
-  "flavor": "They sing below the keel."
- },
- {
-  "id": "deep-7",
-  "name": "Black Water",
-  "suit": "deep",
-  "rank": 7,
-  "cost": 2,
-  "kind": "strike",
-  "power": 9,
-  "text": "Strike for 9.",
-  "flavor": "You cannot see the bottom. It sees you."
- },
- {
-  "id": "deep-8",
-  "name": "Trench Whisper",
-  "suit": "deep",
-  "rank": 8,
-  "cost": 2,
-  "kind": "guard",
-  "power": 11,
-  "text": "Gain 11 guard.",
-  "flavor": "A whisper with weight."
- },
- {
-  "id": "deep-9",
-  "name": "Leviathan Stir",
-  "suit": "deep",
-  "rank": 9,
-  "cost": 2,
-  "kind": "draw",
-  "power": 2,
-  "text": "Draw 2 cards.",
-  "flavor": "Something vast turns over."
- },
- {
-  "id": "deep-10",
-  "name": "Gravity of Graves",
-  "suit": "deep",
-  "rank": 10,
-  "cost": 3,
-  "kind": "strike",
-  "power": 12,
-  "text": "Strike for 12.",
-  "flavor": "Every grave pulls."
- },
- {
-  "id": "deep-11",
-  "name": "The Long Dark",
-  "suit": "deep",
-  "rank": 11,
-  "cost": 3,
-  "kind": "hex",
-  "power": 4,
-  "text": "Hex: rival loses 4 power next intent.",
-  "flavor": "Darkness with a memory."
- },
- {
-  "id": "deep-12",
-  "name": "What the Deep Returns",
-  "suit": "deep",
-  "rank": 12,
-  "cost": 3,
-  "kind": "strike",
-  "power": 14,
-  "text": "Strike for 14.",
-  "flavor": "Nothing given to the deep is lost."
- }
+  {
+    id: 'deep-cold-seep',
+    name: 'Cold Seep',
+    suit: 'deep',
+    kind: 'hex',
+    cost: 1,
+    power: 3,
+    rank: 1,
+    text: 'Weaken the shown intent by 3.',
+    flavor: 'The chill arrives long before the water does.'
+  },
+  {
+    id: 'deep-abyss-eye',
+    name: 'Abyss Eye',
+    suit: 'deep',
+    kind: 'strike',
+    cost: 1,
+    power: 5,
+    rank: 2,
+    text: 'Strike 5.',
+    flavor: 'It looked back. That was the whole attack.'
+  },
+  {
+    id: 'deep-pressure-hush',
+    name: 'Pressure Hush',
+    suit: 'deep',
+    kind: 'guard',
+    cost: 1,
+    power: 6,
+    rank: 3,
+    text: 'Gain 6 guard.',
+    flavor: 'Down here even shouting arrives as a suggestion.'
+  },
+  {
+    id: 'deep-wreck-mend',
+    name: 'Wreck Mend',
+    suit: 'deep',
+    kind: 'mend',
+    cost: 2,
+    power: 7,
+    rank: 4,
+    text: 'Mend 7 hull.',
+    flavor: 'Salvaged timber remembers being a ship.'
+  },
+  {
+    id: 'deep-silt-memory',
+    name: 'Silt Memory',
+    suit: 'deep',
+    kind: 'draw',
+    cost: 2,
+    power: 2,
+    rank: 5,
+    text: 'Draw 2 cards.',
+    flavor: 'Stir the bottom and old years float up.'
+  },
+  {
+    id: 'deep-trench-grasp',
+    name: 'Trench Grasp',
+    suit: 'deep',
+    kind: 'strike',
+    cost: 2,
+    power: 8,
+    rank: 6,
+    text: 'Strike 8.',
+    flavor: 'Something down there has been practising its grip.'
+  },
+  {
+    id: 'deep-drowned-bell',
+    name: 'Drowned Bell',
+    suit: 'deep',
+    kind: 'hex',
+    cost: 2,
+    power: 5,
+    rank: 7,
+    text: 'Weaken the shown intent by 5.',
+    flavor: 'It tolls for plans. Yours, specifically, just now.'
+  },
+  {
+    id: 'deep-pearl-mend',
+    name: 'Pearl Mend',
+    suit: 'deep',
+    kind: 'mend',
+    cost: 1,
+    power: 4,
+    rank: 8,
+    text: 'Mend 4 hull.',
+    flavor: 'Layer on layer until the hurt turns lustrous.'
+  },
+  {
+    id: 'deep-leviathan-turn',
+    name: 'Leviathan Turn',
+    suit: 'deep',
+    kind: 'strike',
+    cost: 3,
+    power: 12,
+    rank: 9,
+    text: 'Strike 12.',
+    flavor: 'It only rolled over. The harbour felt it anyway.'
+  },
+  {
+    id: 'deep-sunken-vault',
+    name: 'Sunken Vault',
+    suit: 'deep',
+    kind: 'guard',
+    cost: 2,
+    power: 9,
+    rank: 10,
+    text: 'Gain 9 guard.',
+    flavor: 'Built to keep treasure in. Works just as well reversed.'
+  },
+  {
+    id: 'deep-last-light',
+    name: 'Last Light',
+    suit: 'deep',
+    kind: 'hex',
+    cost: 3,
+    power: 7,
+    rank: 11,
+    text: 'Weaken the shown intent by 7.',
+    flavor: 'The anglerfish smiles, and resolve quietly leaves.'
+  },
+  {
+    id: 'deep-what-sinks',
+    name: 'What Sinks, Remembers',
+    suit: 'deep',
+    kind: 'strike',
+    cost: 2,
+    power: 9,
+    rank: 12,
+    text: 'Strike 9.',
+    flavor: 'Every grudge the harbour drowned, surfacing at once.'
+  }
 ];

@@ -1,135 +1,136 @@
-// The twelve Coral cards: heavy strikes, growing power. Ranks 1-12 feed rising-sequence combos.
+// Coral current — heavy strikes behind living guard. Grow sharp, or be
+// scraped away: coral hits hardest and walls up, but pays full price for it.
 export const CORAL_CARDS = [
- {
-  "id": "coral-1",
-  "name": "Coral Fang",
-  "suit": "coral",
-  "rank": 1,
-  "cost": 0,
-  "kind": "strike",
-  "power": 3,
-  "text": "Strike for 3.",
-  "flavor": "The reef bites first."
- },
- {
-  "id": "coral-2",
-  "name": "Reef Barb",
-  "suit": "coral",
-  "rank": 2,
-  "cost": 0,
-  "kind": "guard",
-  "power": 5,
-  "text": "Gain 5 guard.",
-  "flavor": "Small, red, unforgettable."
- },
- {
-  "id": "coral-3",
-  "name": "Polyp Bloom",
-  "suit": "coral",
-  "rank": 3,
-  "cost": 1,
-  "kind": "draw",
-  "power": 1,
-  "text": "Draw 1 card.",
-  "flavor": "It grows toward trouble."
- },
- {
-  "id": "coral-4",
-  "name": "Scraping Reef",
-  "suit": "coral",
-  "rank": 4,
-  "cost": 1,
-  "kind": "strike",
-  "power": 6,
-  "text": "Strike for 6.",
-  "flavor": "A thousand tiny arguments."
- },
- {
-  "id": "coral-5",
-  "name": "Crimson Shelf",
-  "suit": "coral",
-  "rank": 5,
-  "cost": 1,
-  "kind": "mend",
-  "power": 4,
-  "text": "Mend 4 hull.",
-  "flavor": "Beauty with an edge."
- },
- {
-  "id": "coral-6",
-  "name": "Branching Wrath",
-  "suit": "coral",
-  "rank": 6,
-  "cost": 1,
-  "kind": "hex",
-  "power": 3,
-  "text": "Hex: rival loses 3 power next intent.",
-  "flavor": "Every branch a threat."
- },
- {
-  "id": "coral-7",
-  "name": "Anemone Snare",
-  "suit": "coral",
-  "rank": 7,
-  "cost": 2,
-  "kind": "strike",
-  "power": 9,
-  "text": "Strike for 9.",
-  "flavor": "Soft arms, hard lesson."
- },
- {
-  "id": "coral-8",
-  "name": "Living Wall",
-  "suit": "coral",
-  "rank": 8,
-  "cost": 2,
-  "kind": "guard",
-  "power": 11,
-  "text": "Gain 11 guard.",
-  "flavor": "It was a wall before it was alive."
- },
- {
-  "id": "coral-9",
-  "name": "Spine Garden",
-  "suit": "coral",
-  "rank": 9,
-  "cost": 2,
-  "kind": "draw",
-  "power": 2,
-  "text": "Draw 2 cards.",
-  "flavor": "Walk carefully. Bleed politely."
- },
- {
-  "id": "coral-10",
-  "name": "Bloodtide Bloom",
-  "suit": "coral",
-  "rank": 10,
-  "cost": 3,
-  "kind": "strike",
-  "power": 12,
-  "text": "Strike for 12.",
-  "flavor": "The water blushes."
- },
- {
-  "id": "coral-11",
-  "name": "Reef Sovereign",
-  "suit": "coral",
-  "rank": 11,
-  "cost": 3,
-  "kind": "hex",
-  "power": 4,
-  "text": "Hex: rival loses 4 power next intent.",
-  "flavor": "Bow, or be grown over."
- },
- {
-  "id": "coral-12",
-  "name": "Heart of the Shelf",
-  "suit": "coral",
-  "rank": 12,
-  "cost": 3,
-  "kind": "strike",
-  "power": 14,
-  "text": "Strike for 14.",
-  "flavor": "The shelf keeps its own heart."
- }
+  {
+    id: 'coral-polyp-prick',
+    name: 'Polyp Prick',
+    suit: 'coral',
+    kind: 'strike',
+    cost: 1,
+    power: 5,
+    rank: 1,
+    text: 'Strike 5.',
+    flavor: 'A thousand tiny mouths, all of them rude.'
+  },
+  {
+    id: 'coral-reef-shoulder',
+    name: 'Reef Shoulder',
+    suit: 'coral',
+    kind: 'guard',
+    cost: 1,
+    power: 6,
+    rank: 2,
+    text: 'Gain 6 guard.',
+    flavor: 'Lean on the reef. It has leaned back for centuries.'
+  },
+  {
+    id: 'coral-barnacle-ram',
+    name: 'Barnacle Ram',
+    suit: 'coral',
+    kind: 'strike',
+    cost: 2,
+    power: 8,
+    rank: 3,
+    text: 'Strike 8.',
+    flavor: 'Slow, encrusted, and completely unbothered by your plans.'
+  },
+  {
+    id: 'coral-anemone-grasp',
+    name: 'Anemone Grasp',
+    suit: 'coral',
+    kind: 'hex',
+    cost: 1,
+    power: 3,
+    rank: 4,
+    text: 'Weaken the shown intent by 3.',
+    flavor: 'Soft arms, firm opinions about letting go.'
+  },
+  {
+    id: 'coral-staghorn-lance',
+    name: 'Staghorn Lance',
+    suit: 'coral',
+    kind: 'strike',
+    cost: 2,
+    power: 9,
+    rank: 5,
+    text: 'Strike 9.',
+    flavor: 'It grew this point for a decade. Patience, weaponised.'
+  },
+  {
+    id: 'coral-living-bulwark',
+    name: 'Living Bulwark',
+    suit: 'coral',
+    kind: 'guard',
+    cost: 3,
+    power: 12,
+    rank: 6,
+    text: 'Gain 12 guard.',
+    flavor: 'The wall breathes. The wall remembers every ship.'
+  },
+  {
+    id: 'coral-spawn-drift',
+    name: 'Spawn Drift',
+    suit: 'coral',
+    kind: 'draw',
+    cost: 2,
+    power: 2,
+    rank: 7,
+    text: 'Draw 2 cards.',
+    flavor: 'One night a year the whole reef lets go at once.'
+  },
+  {
+    id: 'coral-calcite-knuckle',
+    name: 'Calcite Knuckle',
+    suit: 'coral',
+    kind: 'strike',
+    cost: 1,
+    power: 6,
+    rank: 8,
+    text: 'Strike 6.',
+    flavor: 'Dockside rules: the reef always swings second, and last.'
+  },
+  {
+    id: 'coral-bleach-scare',
+    name: 'Bleach Scare',
+    suit: 'coral',
+    kind: 'hex',
+    cost: 2,
+    power: 5,
+    rank: 9,
+    text: 'Weaken the shown intent by 5.',
+    flavor: 'Even rivals hesitate when the colour drains out.'
+  },
+  {
+    id: 'coral-garden-mend',
+    name: 'Garden Mend',
+    suit: 'coral',
+    kind: 'mend',
+    cost: 2,
+    power: 6,
+    rank: 10,
+    text: 'Mend 6 hull.',
+    flavor: 'New growth over old scars, pink over grey.'
+  },
+  {
+    id: 'coral-reefbreaker',
+    name: 'Reefbreaker Surge',
+    suit: 'coral',
+    kind: 'strike',
+    cost: 3,
+    power: 13,
+    rank: 11,
+    text: 'Strike 13.',
+    flavor: 'The whole garden stands up and walks at you.'
+  },
+  {
+    id: 'coral-old-growth',
+    name: 'Old Growth',
+    suit: 'coral',
+    kind: 'guard',
+    cost: 2,
+    power: 9,
+    rank: 12,
+    text: 'Gain 9 guard.',
+    flavor: 'Older than the harbour, younger than the argument.'
+  }
 ];

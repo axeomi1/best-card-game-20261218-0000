@@ -1,135 +1,136 @@
-// The twelve Gull cards: evasion, guard, trickery. Ranks 1-12 feed rising-sequence combos.
+// Gull current — evasion, guard and trickery. Steal the wind, mock the
+// storm: gull cards are cheap, slippery, and forever ruining a shown intent.
 export const GULL_CARDS = [
- {
-  "id": "gull-1",
-  "name": "Chip Thief",
-  "suit": "gull",
-  "rank": 1,
-  "cost": 0,
-  "kind": "strike",
-  "power": 3,
-  "text": "Strike for 3.",
-  "flavor": "Your lunch is gone. So is he."
- },
- {
-  "id": "gull-2",
-  "name": "Wing Flick",
-  "suit": "gull",
-  "rank": 2,
-  "cost": 0,
-  "kind": "guard",
-  "power": 5,
-  "text": "Gain 5 guard.",
-  "flavor": "A wing, a wink, nothing."
- },
- {
-  "id": "gull-3",
-  "name": "Caw and Vanish",
-  "suit": "gull",
-  "rank": 3,
-  "cost": 1,
-  "kind": "draw",
-  "power": 1,
-  "text": "Draw 1 card.",
-  "flavor": "Noise is a kind of armour."
- },
- {
-  "id": "gull-4",
-  "name": "Harbour Scamp",
-  "suit": "gull",
-  "rank": 4,
-  "cost": 1,
-  "kind": "strike",
-  "power": 6,
-  "text": "Strike for 6.",
-  "flavor": "Born on a bollard, raised by theft."
- },
- {
-  "id": "gull-5",
-  "name": "Feather Screen",
-  "suit": "gull",
-  "rank": 5,
-  "cost": 1,
-  "kind": "mend",
-  "power": 4,
-  "text": "Mend 4 hull.",
-  "flavor": "Feathers between you and fate."
- },
- {
-  "id": "gull-6",
-  "name": "Divebomb",
-  "suit": "gull",
-  "rank": 6,
-  "cost": 1,
-  "kind": "hex",
-  "power": 3,
-  "text": "Hex: rival loses 3 power next intent.",
-  "flavor": "Gravity, weaponised."
- },
- {
-  "id": "gull-7",
-  "name": "Stolen Crust",
-  "suit": "gull",
-  "rank": 7,
-  "cost": 2,
-  "kind": "strike",
-  "power": 9,
-  "text": "Strike for 9.",
-  "flavor": "Even crumbs have champions."
- },
- {
-  "id": "gull-8",
-  "name": "Sky Pirate",
-  "suit": "gull",
-  "rank": 8,
-  "cost": 2,
-  "kind": "guard",
-  "power": 11,
-  "text": "Gain 11 guard.",
-  "flavor": "He taxes every ship in chips."
- },
- {
-  "id": "gull-9",
-  "name": "Tailwind Trick",
-  "suit": "gull",
-  "rank": 9,
-  "cost": 2,
-  "kind": "draw",
-  "power": 2,
-  "text": "Draw 2 cards.",
-  "flavor": "The wind works for him now."
- },
- {
-  "id": "gull-10",
-  "name": "Shrieking Flock",
-  "suit": "gull",
-  "rank": 10,
-  "cost": 3,
-  "kind": "strike",
-  "power": 12,
-  "text": "Strike for 12.",
-  "flavor": "A hundred beaks, one opinion."
- },
- {
-  "id": "gull-11",
-  "name": "White Squall",
-  "suit": "gull",
-  "rank": 11,
-  "cost": 3,
-  "kind": "hex",
-  "power": 4,
-  "text": "Hex: rival loses 4 power next intent.",
-  "flavor": "White wings, black weather."
- },
- {
-  "id": "gull-12",
-  "name": "King of the Pier",
-  "suit": "gull",
-  "rank": 12,
-  "cost": 3,
-  "kind": "strike",
-  "power": 14,
-  "text": "Strike for 14.",
-  "flavor": "The pier is his throne."
- }
+  {
+    id: 'gull-chip-thief',
+    name: 'Chip Thief',
+    suit: 'gull',
+    kind: 'strike',
+    cost: 0,
+    power: 3,
+    rank: 1,
+    text: 'Strike 3. Free — it was never your chip.',
+    flavor: 'Gone before the outrage finishes forming.'
+  },
+  {
+    id: 'gull-wing-flick',
+    name: 'Wing Flick',
+    suit: 'gull',
+    kind: 'guard',
+    cost: 1,
+    power: 5,
+    rank: 2,
+    text: 'Gain 5 guard.',
+    flavor: 'One shrug of feathers and the blow lands on weather.'
+  },
+  {
+    id: 'gull-rooftop-jeer',
+    name: 'Rooftop Jeer',
+    suit: 'gull',
+    kind: 'hex',
+    cost: 1,
+    power: 3,
+    rank: 3,
+    text: 'Weaken the shown intent by 3.',
+    flavor: 'Hard to aim while the whole roof is laughing.'
+  },
+  {
+    id: 'gull-dive-bomb',
+    name: 'Dive Bomb',
+    suit: 'gull',
+    kind: 'strike',
+    cost: 2,
+    power: 8,
+    rank: 4,
+    text: 'Strike 8.',
+    flavor: 'From a speck to a problem in one held breath.'
+  },
+  {
+    id: 'gull-scavenge',
+    name: 'Scavenge the Pier',
+    suit: 'gull',
+    kind: 'draw',
+    cost: 1,
+    power: 2,
+    rank: 5,
+    text: 'Draw 2 cards.',
+    flavor: 'Somebody always drops something worth having.'
+  },
+  {
+    id: 'gull-thermal-ride',
+    name: 'Thermal Ride',
+    suit: 'gull',
+    kind: 'guard',
+    cost: 2,
+    power: 8,
+    rank: 6,
+    text: 'Gain 8 guard.',
+    flavor: 'Rise on warm air and let the trouble pass underneath.'
+  },
+  {
+    id: 'gull-beak-and-run',
+    name: 'Beak and Run',
+    suit: 'gull',
+    kind: 'strike',
+    cost: 1,
+    power: 5,
+    rank: 7,
+    text: 'Strike 5.',
+    flavor: 'The peck is small. The audacity is load-bearing.'
+  },
+  {
+    id: 'gull-preen-and-mend',
+    name: 'Preen and Mend',
+    suit: 'gull',
+    kind: 'mend',
+    cost: 1,
+    power: 4,
+    rank: 8,
+    text: 'Mend 4 hull.',
+    flavor: 'Every feather back in place, dignity mostly restored.'
+  },
+  {
+    id: 'gull-mob-screech',
+    name: 'Mob Screech',
+    suit: 'gull',
+    kind: 'hex',
+    cost: 2,
+    power: 5,
+    rank: 9,
+    text: 'Weaken the shown intent by 5.',
+    flavor: 'One gull is a nuisance. Forty is a weather event.'
+  },
+  {
+    id: 'gull-harbour-hawk',
+    name: 'Harbour Hawk Act',
+    suit: 'gull',
+    kind: 'strike',
+    cost: 3,
+    power: 11,
+    rank: 10,
+    text: 'Strike 11.',
+    flavor: 'It is not a hawk. Tell that to your hull.'
+  },
+  {
+    id: 'gull-stolen-compass',
+    name: 'Stolen Compass',
+    suit: 'gull',
+    kind: 'draw',
+    cost: 2,
+    power: 3,
+    rank: 11,
+    text: 'Draw 3 cards.',
+    flavor: 'North is wherever the gull says it is now.'
+  },
+  {
+    id: 'gull-last-laugh',
+    name: 'Last Laugh',
+    suit: 'gull',
+    kind: 'guard',
+    cost: 1,
+    power: 6,
+    rank: 12,
+    text: 'Gain 6 guard.',
+    flavor: 'Mock the storm from directly behind a chimney.'
+  }
 ];
