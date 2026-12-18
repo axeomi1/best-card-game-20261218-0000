@@ -13,7 +13,7 @@ const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
 function copyTree(src: string, dst: string): void {
   try { mkdirSync(dst, { recursive: true }); } catch { /* already exists */ }
-  try { chmodSync(dst, 0o777); } catch { /* best effort */ }
+  try { chmodSync(dst, 0o755); } catch { /* best effort */ }
   for (const name of readdirSync(src).sort()) {
     const from = join(src, name);
     const to = join(dst, name);
@@ -21,7 +21,7 @@ function copyTree(src: string, dst: string): void {
       copyTree(from, to);
     } else {
       writeFileSync(to, readFileSync(from));
-      try { chmodSync(to, 0o666); } catch { /* best effort */ }
+      try { chmodSync(to, 0o644); } catch { /* best effort */ }
     }
   }
 }
@@ -36,5 +36,5 @@ writeFileSync(join(out, 'dossier.json'), buildDossier(out, {
   game_max_bytes: 50331648,
   game_path_max_bytes: 1000,
 }));
-try { chmodSync(join(out, 'dossier.json'), 0o666); } catch { /* best effort */ }
-console.log('tidewrack: game, screenshots and dossier.json written to ' + out);
+try { chmodSync(join(out, 'dossier.json'), 0o644); } catch { /* best effort */ }
+console.log('tidewrack v2: game, screenshots and dossier.json written to ' + out);

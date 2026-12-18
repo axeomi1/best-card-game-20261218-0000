@@ -10,6 +10,7 @@ export function resultScreen({won,state,heading,story,nextLabel}){
       <div><b>${state.score}</b><span>final score (stakes x${state.stakes})</span></div>
       <div><b>${grade(state.score)}</b><span>harbour grade</span></div>
       <div><b>${state.turn}</b><span>turns / tide</span></div>
+      <div><b>${state.gridLines||0}</b><span>🌊 tide lines claimed</span></div>
       <div><b>${Math.max(0,state.hp)}/${state.maxHp}</b><span>hull remaining</span></div>
     </div>
     <p class="charm-tray">${charmNames(state).map(c=>`<span class="charm-chip">${c.icon} ${c.name}</span>`).join('')}</p>

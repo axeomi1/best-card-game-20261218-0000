@@ -10,8 +10,8 @@ export function titleScreen(sel){
     <h1 class="game-title">TIDEWRACK</h1>
     <p class="tagline">${TITLE_TAGLINE}</p>
     <p class="spec-strip">${c.cards} cards · ${c.rivals} named rivals with readable intents ·
-      suit-chain combos · double-or-nothing gambit stakes · ${c.archetypes} deck archetypes ·
-      ${c.charms} harbour charms · ${c.modes} modes</p>
+      3x3 tide-grid line claims · suit-chain combos · double-or-nothing gambit stakes ·
+      ${c.archetypes} deck archetypes · ${c.charms} harbour charms · ${c.modes} modes · v2</p>
     <section class="mode-grid">${MODES.map(m=>`
       <button class="mode-card" data-action="mode" data-mode="${m.id}">
         <span class="mode-icon">${m.icon}</span><strong>${m.name}</strong><span>${m.desc}</span>

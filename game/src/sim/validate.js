@@ -6,4 +6,4 @@ import { ARCHETYPES } from '../data/archetypes-index.js';
 export function contentCounts(){ return {cards:ALL_CARDS.length,rivals:RIVALS.length,
   charms:ALL_CHARMS.length,archetypes:ARCHETYPES.length,modes:4}; }
 export function validateContent(){ const c=contentCounts();
-  return c.cards>=36&&c.rivals>=5&&c.charms>=9&&c.archetypes>=3; }
+  return c.cards>=54&&c.rivals>=9&&c.charms>=15&&c.archetypes>=3; }

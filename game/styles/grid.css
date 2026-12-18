@@ -1,0 +1,73 @@
+/* Tide Grid (v2): the 3x3 harbour board between the captains. */
+.tide-grid {
+  background: linear-gradient(160deg, rgba(11,59,74,.92), rgba(6,32,44,.94));
+  border: 2px solid #2ec4b6; border-radius: 14px; padding: 10px 14px 8px;
+  box-shadow: 0 0 24px rgba(46,196,182,.35), inset 0 0 30px rgba(46,196,182,.12);
+  text-align: center; min-width: 252px;
+}
+.tide-grid h3 { margin: 0 0 8px; font-size: 17px; letter-spacing: 2px; color: #aef0e4; }
+.grid-sub { display: block; font-size: 11px; letter-spacing: 0; color: #ffd166; font-weight: 600; }
+.grid-board {
+  display: grid; grid-template-columns: repeat(3, 66px); gap: 5px;
+  justify-content: center;
+}
+.grid-cell {
+  height: 46px; border-radius: 10px; display: flex; flex-direction: column;
+  align-items: center; justify-content: center; gap: 1px;
+  font: inherit; cursor: default;
+}
+.grid-cell.empty {
+  background: rgba(255,255,255,.06); border: 2px dashed rgba(174,240,228,.45);
+  color: rgba(174,240,228,.55); font-size: 20px; cursor: pointer;
+}
+.grid-cell.empty:hover { border-color: #ffd166; color: #ffd166; }
+.grid-cell.empty.hot {
+  border: 2px solid #ffd166; background: rgba(255,209,102,.18);
+  animation: grid-pulse .8s ease-in-out infinite alternate;
+}
+.grid-cell.empty.aimed { border: 3px solid #ff6b6b; background: rgba(255,107,107,.16); }
+@keyframes grid-pulse {
+  from { box-shadow: 0 0 4px rgba(255,209,102,.4); }
+  to { box-shadow: 0 0 18px rgba(255,209,102,.95); }
+}
+.grid-cell.you, .grid-cell.rival {
+  background: linear-gradient(150deg, var(--cell), var(--cell-dark));
+  color: #fff; text-shadow: 0 1px 3px rgba(0,0,0,.7);
+}
+.grid-cell.you { border: 3px solid #fff; box-shadow: 0 0 12px var(--cell); }
+.grid-cell.rival { border: 3px solid #1a1a2e; filter: saturate(.75) brightness(.8); }
+.grid-glyph { font-size: 26px; line-height: 1; font-weight: 800; }
+.grid-cell small { font-size: 10px; letter-spacing: 1px; text-transform: uppercase; }
+.grid-stats { margin: 8px 0 2px; font-size: 13px; color: #d7f5ee; }
+.you-count { color: #2ec4b6; } .rival-count { color: #ff8a7a; }
+.aim-note { color: #ffd166; }
+/* v2 duel layout: fit rival + grid + hand + HUD inside one 800px screen. */
+.duel { gap: 6px; }
+.duel .rival-panel { padding: 7px 16px; }
+.duel .portrait { width: 82px; height: 82px; }
+.duel .intent { padding: 7px 14px; }
+.duel .rival-info h2 { font-size: 27px; }
+.table-mid .card-back { width: 62px; height: 88px; }
+.duel .player-hand .card { width: 138px; padding: 5px; }
+.duel .player-hand .card-flavor { font-size: 11px; }
+.duel .hud-stats { font-size: 15px; margin: 4px 0 2px; }
+.duel .charm-chip { font-size: 12.5px; padding: 2px 9px; }
+.duel .player-hud { padding: 7px 16px; }
+.duel .tide-meter { height: 74px; }
+.duel .hud-actions { gap: 6px; }
+.duel .hp-bar { height: 22px; } .duel .hp-bar span { line-height: 22px; }
+.duel .rival-quote { margin-top: 3px; font-size: 15px; }
+.duel .player-hand .card-art { height: 68px; }
+.duel .hud-main h3 { margin-bottom: 3px; font-size: 17px; }
+.duel-head .mode-chip { padding: 2px 12px; }
+.duel .charm-tray { margin: 2px 0 0; }
+/* v2 ladder: nine rivals fit one screen. */
+.ladder { gap: 7px; }
+.ladder .screen-title { font-size: 34px; margin: 4px 0 0; }
+.ladder-stats { margin: 0; font-size: 16px; }
+.ladder-grid { gap: 9px; }
+.rung { padding: 7px 12px; }
+.rung .portrait { width: 46px; height: 46px; }
+.rung h3 { font-size: 18px; margin-top: 1px; }
+.rung p { font-size: 13px; margin: 1px 0; }
+.ladder .intro-vignette { margin: 0; font-size: 15px; }
